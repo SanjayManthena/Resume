@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 820px;
+  margin: 30px auto;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  border-radius: 5px;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 18px 24px;
+  margin: -32px -24px 24px -24px;
+  border-radius: 5px 5px 0 0;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 8px;
+  font-size: 2.2em;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+header h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.16em;
+  font-weight: 600;
+}
+
+.contact {
+  font-size: 1em;
+  margin: 6px 0;
+}
+
+.contact a {
+  color: #3599db;
+  text-decoration: none;
+}
+
+section {
+  margin-bottom: 26px;
+}
+
+h3 {
+  background: #f3f3f3;
+  margin: 0 -24px 12px -24px;
+  padding: 9px 24px;
+  font-size: 1.13em;
+  font-weight: bold;
+  border-radius: 3px;
+  color: #222;
+}
+
+.skills ul, .links ul, .experience ul, .job ul, .languages ul, .soft-skills ul, .activities ul, .certifications ul {
+  margin: 6px 0 0 20px;
+  padding: 0;
+}
+
+.job {
+  margin-bottom: 14px;
+}
+
+.job h4 {
+  margin: 0 0 3px 0;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.date {
+  float: right;
+  font-size: 0.98em;
+  color: #555;
+}
+
+.projects .project {
+  margin-bottom: 10px;
+}
+
+.projects strong {
+  color: #222;
+}
+
+.education table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.education th, .education td {
+  border: 1px solid #d6d6d6;
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.education th {
+  background: #f3f3f3;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 14px 4px;
+  }
+  header {
+    padding: 10px 4px;
+  }
+  h3 {
+    padding: 7px 4px;
+    margin: 0 -4px 12px -4px;
+  }
+  .education th, .education td {
+    padding: 6px 2px;
+  }
+}
